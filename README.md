@@ -6,6 +6,10 @@ A Model Context Protocol (MCP) server that allows interacting with the CipherTru
 
 This MCP server enables AI applications and LLMs to securely protect and reveal sensitive data through the CipherTrust CRDP service. It supports both individual and bulk protect and reveal operations with versioning support.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/sanyambassi-thales-cdsp-crdp-mcp-server).
+
 ## Demo Videos
 
 - **Video 1**: [https://youtu.be/O2pQRoykaaU] - Deployment and usage with Cursor AI
